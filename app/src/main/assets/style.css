@@ -1,0 +1,188 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #070b14;
+  color: #edf5ff;
+  font-family: Arial, sans-serif;
+  padding: 18px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg,#087cff,#00e5ff);
+  font-size: 25px;
+  font-weight: bold;
+  box-shadow: 0 0 25px #008cff55;
+}
+
+h1 {
+  font-size: 25px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #718ba8;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+}
+
+.camera {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #101b2b;
+  border: 1px solid #1e3a59;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px #007bff15;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+#placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #36baff;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  line-height: 2;
+}
+
+.camera-status {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #050b16cc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #36baff;
+  font-size: 10px;
+}
+
+.controls, .gallery {
+  background: #101a29;
+  border: 1px solid #20334d;
+  border-radius: 17px;
+  padding: 17px;
+  margin-top: 17px;
+}
+
+button, select {
+  border: 1px solid #294666;
+  border-radius: 11px;
+  background: #14263d;
+  color: white;
+  padding: 13px;
+  font-weight: bold;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+#startCamera {
+  width: 100%;
+  background: linear-gradient(100deg,#087cff,#00bde9);
+  border: none;
+  margin-bottom: 13px;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  color: #a7bdd6;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+label select, label input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+input[type="range"] {
+  accent-color: #00baff;
+}
+
+h2 {
+  font-size: 15px;
+  margin-bottom: 14px;
+  color: #43bfff;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px;
+  color: #8095ad;
+  font-size: 12px;
+}
+
+.gallery-item {
+  min-width: 0;
+  background: #091321;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.gallery-item button {
+  width: 100%;
+  margin-top: 7px;
+  font-size: 11px;
+}
+
+footer {
+  text-align: center;
+  color: #637b96;
+  font-size: 11px;
+  line-height: 2;
+  padding: 25px 0;
+}
+
